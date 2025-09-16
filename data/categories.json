@@ -1,0 +1,38 @@
+[
+  {
+    "id": "b56dcb31-c32c-4cb5-967c-32e7b98f826f",
+    "name": "Dining Tables",
+    "description": "Premium teak dining tables for your family",
+    "createdAt": "2025-09-15T11:58:27.934Z"
+  },
+  {
+    "id": "9b581346-3ce6-49ee-a22e-928ab207ca13",
+    "name": "Chairs",
+    "description": "Comfortable and elegant teak chairs",
+    "createdAt": "2025-09-15T11:58:27.934Z"
+  },
+  {
+    "id": "4eae8c7c-04c2-4826-a63f-ec517272718d",
+    "name": "Wardrobes",
+    "description": "Spacious teak wardrobes for storage",
+    "createdAt": "2025-09-15T11:58:27.934Z"
+  },
+  {
+    "id": "91544339-bd53-497e-89e8-2d5de7b7c55e",
+    "name": "Beds",
+    "description": "Luxurious teak beds for ultimate comfort",
+    "createdAt": "2025-09-15T11:58:27.934Z"
+  },
+  {
+    "id": "8da66a57-0413-48e9-a998-65d9d327161c",
+    "name": "Sofas",
+    "description": "Stylish teak sofas for your living room",
+    "createdAt": "2025-09-15T11:58:27.934Z"
+  },
+  {
+    "id": "4e0e6652-44e4-4f4f-ada2-86134d527bb6",
+    "name": "Cabinets",
+    "description": "Functional teak cabinets for organization",
+    "createdAt": "2025-09-15T11:58:27.934Z"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "0c12188f-7fad-4f28-b242-e05a9d09b821",
+    "name": "4-Seater Tables",
+    "categoryId": "b56dcb31-c32c-4cb5-967c-32e7b98f826f",
+    "description": "Perfect for small families",
+    "imageUrl": "/images/dining-table.webp",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "cbd04275-dcb3-4f86-b982-f94e2f6aeeae",
+    "name": "6-Seater Tables",
+    "categoryId": "b56dcb31-c32c-4cb5-967c-32e7b98f826f",
+    "description": "Ideal for medium families",
+    "imageUrl": "/images/dining-table.webp",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "3bf07c8c-3016-4377-9caa-2bcdbf4e36d6",
+    "name": "8-Seater Tables",
+    "categoryId": "b56dcb31-c32c-4cb5-967c-32e7b98f826f",
+    "description": "Great for large families",
+    "imageUrl": "/images/dining-table.webp",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "384fafc6-6e04-430d-a753-c0d6d6f9a2cb",
+    "name": "Round Tables",
+    "categoryId": "b56dcb31-c32c-4cb5-967c-32e7b98f826f",
+    "description": "Classic round dining tables",
+    "imageUrl": "/images/dining-table.webp",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "6ca72d87-47c8-484b-bd6d-f56068b53467",
+    "name": "Rectangular Tables",
+    "categoryId": "b56dcb31-c32c-4cb5-967c-32e7b98f826f",
+    "description": "Traditional rectangular designs",
+    "imageUrl": "/images/dining-table.webp",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "4f9f54f8-4053-41ef-81e1-eaf38fcc0128",
+    "name": "Dining Chairs",
+    "categoryId": "9b581346-3ce6-49ee-a22e-928ab207ca13",
+    "description": "Comfortable dining chairs",
+    "imageUrl": "/images/chair-set.jpg",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "be0d5633-74ac-40d7-aac2-1bd0d31fb6ab",
+    "name": "Office Chairs",
+    "categoryId": "9b581346-3ce6-49ee-a22e-928ab207ca13",
+    "description": "Ergonomic office chairs",
+    "imageUrl": "/images/chair-set.jpg",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "1f2aa35f-9507-4ecf-b7c7-e24fe4fe3307",
+    "name": "Lounge Chairs",
+    "categoryId": "9b581346-3ce6-49ee-a22e-928ab207ca13",
+    "description": "Relaxing lounge chairs",
+    "imageUrl": "/images/chair-set.jpg",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "beb05b98-3f16-448f-8381-c37d928fea63",
+    "name": "Bar Stools",
+    "categoryId": "9b581346-3ce6-49ee-a22e-928ab207ca13",
+    "description": "Stylish bar stools",
+    "imageUrl": "/images/modern-chairs.webp",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "93f15284-91e0-4353-9917-117e44075161",
+    "name": "Rocking Chairs",
+    "categoryId": "9b581346-3ce6-49ee-a22e-928ab207ca13",
+    "description": "Traditional rocking chairs",
+    "imageUrl": "/images/chair-set.jpg",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "188cd34c-ab2d-4c05-87b2-6272ac6f7dfc",
+    "name": "2-Door Wardrobes",
+    "categoryId": "4eae8c7c-04c2-4826-a63f-ec517272718d",
+    "description": "Compact 2-door designs",
+    "imageUrl": "/images/wardrobe.webp",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "51a2267b-c25b-4801-b24d-f85b76d51998",
+    "name": "3-Door Wardrobes",
+    "categoryId": "4eae8c7c-04c2-4826-a63f-ec517272718d",
+    "description": "Medium 3-door wardrobes",
+    "imageUrl": "/images/wardrobe.webp",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "423a81c3-c1a6-4be8-88e8-60e932cb8bba",
+    "name": "4-Door Wardrobes",
+    "categoryId": "4eae8c7c-04c2-4826-a63f-ec517272718d",
+    "description": "Large 4-door wardrobes",
+    "imageUrl": "/images/wardrobe.webp",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "06ecac72-a15f-45fd-9b7a-86c6a091f2d7",
+    "name": "Walk-in Closets",
+    "categoryId": "4eae8c7c-04c2-4826-a63f-ec517272718d",
+    "description": "Luxury walk-in wardrobes",
+    "imageUrl": "/images/wardrobe.webp",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "87fb06f4-3f5f-4a71-bfae-e07a62b32e37",
+    "name": "Kids Wardrobes",
+    "categoryId": "4eae8c7c-04c2-4826-a63f-ec517272718d",
+    "description": "Child-friendly designs",
+    "imageUrl": "/images/wardrobe.webp",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "c3e1bdc5-18ce-4287-b2a8-ac9ddfbb6052",
+    "name": "Single Beds",
+    "categoryId": "91544339-bd53-497e-89e8-2d5de7b7c55e",
+    "description": "Compact single beds",
+    "imageUrl": "/images/bed.jpg",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "872ecc03-8c67-4088-ad5d-56cf73817e8c",
+    "name": "Double Beds",
+    "categoryId": "91544339-bd53-497e-89e8-2d5de7b7c55e",
+    "description": "Comfortable double beds",
+    "imageUrl": "/images/bed.jpg",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "55ccb9d3-30a9-4ebd-9eb5-b7cb0e95df11",
+    "name": "Queen Size",
+    "categoryId": "91544339-bd53-497e-89e8-2d5de7b7c55e",
+    "description": "Spacious queen beds",
+    "imageUrl": "/images/bed.jpg",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "c5f79f1a-b845-4aa4-86f1-9bc82b5ea1ff",
+    "name": "King Size",
+    "categoryId": "91544339-bd53-497e-89e8-2d5de7b7c55e",
+    "description": "Luxurious king beds",
+    "imageUrl": "/images/bed.jpg",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "0c84dcf3-23b1-4a1d-b3fd-ef0cb8dc2e2f",
+    "name": "Storage Beds",
+    "categoryId": "91544339-bd53-497e-89e8-2d5de7b7c55e",
+    "description": "Beds with storage",
+    "imageUrl": "/images/bed.jpg",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "c9668b42-ea9b-42f0-a7a5-4e3b4116d3aa",
+    "name": "2-Seater Sofas",
+    "categoryId": "8da66a57-0413-48e9-a998-65d9d327161c",
+    "description": "Compact 2-seater sofas",
+    "imageUrl": "/images/sofa.jpg",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "ce17a651-fdda-4712-a971-b4a0fc5a681c",
+    "name": "3-Seater Sofas",
+    "categoryId": "8da66a57-0413-48e9-a998-65d9d327161c",
+    "description": "Standard 3-seater sofas",
+    "imageUrl": "/images/sofa.jpg",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "0c40dfd3-6102-4bce-b632-fca2269b68be",
+    "name": "L-Shaped Sofas",
+    "categoryId": "8da66a57-0413-48e9-a998-65d9d327161c",
+    "description": "Corner L-shaped sofas",
+    "imageUrl": "/images/living-room-set.jpg",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "24ee96d2-d7f4-4178-bdd7-71a9c4874002",
+    "name": "Sectional Sofas",
+    "categoryId": "8da66a57-0413-48e9-a998-65d9d327161c",
+    "description": "Modular sectional sofas",
+    "imageUrl": "/images/living-room-set.jpg",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "c7e5c04f-eec7-4b60-b7b4-2b0f3f2613f3",
+    "name": "Recliners",
+    "categoryId": "8da66a57-0413-48e9-a998-65d9d327161c",
+    "description": "Comfortable recliner chairs",
+    "imageUrl": "/images/sofa.jpg",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "808f2081-f4e0-47ae-968a-fbeb9d6fa428",
+    "name": "TV Units",
+    "categoryId": "4e0e6652-44e4-4f4f-ada2-86134d527bb6",
+    "description": "Entertainment TV units",
+    "imageUrl": "/images/living-room-set.jpg",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "402e02fd-01bc-4f00-8787-6a667ed5f9b1",
+    "name": "Pooja Ghar",
+    "categoryId": "4e0e6652-44e4-4f4f-ada2-86134d527bb6",
+    "description": "Traditional prayer units",
+    "imageUrl": "/images/pooja-ghar.jpg",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "b169548c-136f-4192-a313-43f31467e091",
+    "name": "Storage Cabinets",
+    "categoryId": "4e0e6652-44e4-4f4f-ada2-86134d527bb6",
+    "description": "General storage cabinets",
+    "imageUrl": "/images/wardrobe.webp",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "08b3eaa4-be81-4f7d-9731-519cf88c1740",
+    "name": "Display Units",
+    "categoryId": "4e0e6652-44e4-4f4f-ada2-86134d527bb6",
+    "description": "Decorative display cabinets",
+    "imageUrl": "/images/wardrobe.webp",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  },
+  {
+    "id": "d8acebca-b5bc-4099-a521-e442fc6784bd",
+    "name": "Kitchen Cabinets",
+    "categoryId": "4e0e6652-44e4-4f4f-ada2-86134d527bb6",
+    "description": "Kitchen storage solutions",
+    "imageUrl": "/images/wardrobe.webp",
+    "createdAt": "2025-09-15T11:58:28.009Z"
+  }
+]

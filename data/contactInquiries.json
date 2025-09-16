@@ -1,0 +1,35 @@
+[
+  {
+    "id": "cef90d3d-d6f3-4d87-846c-7462bfbc248a",
+    "firstName": "prajwal",
+    "lastName": "kadam",
+    "email": "kadamprajwal358@gmail.com",
+    "phone": "09699720434",
+    "inquiryType": "product-inquiry",
+    "message": "kjyfdxc",
+    "status": "new",
+    "createdAt": "2025-09-16T04:10:19.897Z"
+  },
+  {
+    "id": "6319ac8e-8926-4d17-a361-8dacb45860de",
+    "firstName": "prajwal",
+    "lastName": "kadam",
+    "email": "kadamprajwal358@gmail.com",
+    "phone": "09699720434",
+    "inquiryType": "custom-order",
+    "message": "Prajwal",
+    "status": "new",
+    "createdAt": "2025-09-16T09:11:32.876Z"
+  },
+  {
+    "id": "7d1e2d99-f45b-4ad5-8adc-68dc156fbe6d",
+    "firstName": "nikita ",
+    "lastName": "nagargoje",
+    "email": "nikitanagargoje4@gmail.com",
+    "phone": "9876567899",
+    "inquiryType": "custom-order",
+    "message": "no doute",
+    "status": "new",
+    "createdAt": "2025-09-16T09:28:25.683Z"
+  }
+]

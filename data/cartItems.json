@@ -1,0 +1,23 @@
+[
+  {
+    "id": "8cf0411a-6491-4f03-ab6a-066b1e7f5d6c",
+    "userId": "c3211cda-aaf0-46df-9b16-016e5b482697",
+    "productId": "7b6523d2-c621-437c-880b-d25869ea9643",
+    "quantity": 1,
+    "createdAt": "2025-09-16T04:53:13.294Z"
+  },
+  {
+    "id": "f1cd973a-3b19-41aa-9ee3-004f01fa2b51",
+    "userId": "aaa67446-6480-4251-b4bd-fc359cd11a0a",
+    "productId": "862ed023-01b3-46b8-984b-b46279ddb883",
+    "quantity": 1,
+    "createdAt": "2025-09-16T07:08:37.171Z"
+  },
+  {
+    "id": "632f72b5-2cb7-43b5-bd56-891038cf0515",
+    "userId": "2764e92b-d1f6-4002-993f-51eb8c433279",
+    "productId": "7b6523d2-c621-437c-880b-d25869ea9643",
+    "quantity": 1,
+    "createdAt": "2025-09-16T09:09:07.507Z"
+  }
+]
